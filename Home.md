@@ -4,3 +4,5 @@
 - Agreed on a date to complete Project Part 1.
 
 
+## Meeting #2 - Feb 12, 2025
+- 
