@@ -41,6 +41,18 @@
 
 - The user adds a description to their profile and makes their account public, they have a unique username and their own profile (US 03.01.01).
 
+## Send Friend Request
+
+<img src="https://github.com/user-attachments/assets/6529aeb4-0e41-4ce7-b9b0-761ebf89134b" alt="sendrequest1" title="sendrequest1" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/6661e3b6-9133-47e3-b7c0-58d58d3fc9f3" alt="sendrequest2" title="sendrequest2" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/0a1994e9-e28b-4cfc-b3ca-b657b655060c" alt="sendrequest3" title="sendrequest3" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/1beb2562-9aaf-47c6-bfda-ee1343cf1446" alt="sendrequest4" title="sendrequest4" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/10ce9563-4a95-4262-9e85-fc6c656cbd01" alt="sendrequest5" title="sendrequest5" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/0ae843a8-298c-44a7-ab70-a1ef46f97842" alt="sendrequest6" title="sendrequest6" width="200" height="400">
+
+
+
+
 ## Log your Mood
 
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
