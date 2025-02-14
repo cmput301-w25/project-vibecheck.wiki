@@ -49,8 +49,8 @@
 <img src="https://github.com/user-attachments/assets/1beb2562-9aaf-47c6-bfda-ee1343cf1446" alt="sendrequest4" title="sendrequest4" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/10ce9563-4a95-4262-9e85-fc6c656cbd01" alt="sendrequest5" title="sendrequest5" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/0ae843a8-298c-44a7-ab70-a1ef46f97842" alt="sendrequest6" title="sendrequest6" width="200" height="400">
- User asks another participant to follow their most recent
- mood event(US 05.01.01).
+
+* User asks another participant to follow their most recent mood event (US 05.01.01).
 
 ## Receive Friend Request
 
@@ -66,9 +66,7 @@
 <img src="https://github.com/user-attachments/assets/4c4c8a45-7222-4234-a276-bd14caa128ac" alt="friendreq10" title="friendreq10" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/1212b985-ef32-491b-985f-0f239d3d1013" alt="friendreq11" title="friendreq11" width="200" height="400">
 
-
- User may grant another participant permission to follow their
- most recent mood event(US 05.02.01).
+* User may grant another participant permission to follow their most recent mood event (US 05.02.01).
 
 ## Log Your Mood
 
