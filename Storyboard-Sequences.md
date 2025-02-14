@@ -118,4 +118,4 @@
 <img src="https://github.com/user-attachments/assets/abf92c6e-ad2f-46f8-b66d-ded5d6103a68" alt="history15" title="history15" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/88bfe243-e284-43d0-914d-6844f0704ffc" alt="history16" title="history16" width="200" height="400">
 
-- The user can filter their mood history by location, moood and social situation (US 04.01.01 through US 04.04.01). They can filter by location where the search bar is shown. They can filter by order of events (chronological or reverse-chronological) by clicking the button beside the location dropdown, and they can filter by social situation using the button with the filter icon.
+- The user can filter their mood history by location, mood and social situation (US 04.01.01 through US 04.04.01). They can filter by location where the search bar is shown. They can filter by order of events (chronological or reverse-chronological) by clicking the button beside the location dropdown, and they can filter by social situation using the button with the filter icon.
