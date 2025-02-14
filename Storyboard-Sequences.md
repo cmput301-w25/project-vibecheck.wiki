@@ -1,6 +1,9 @@
 # VibeCheck Storyboard Sequences
 ## Signup/Login
 <img src="https://github.com/user-attachments/assets/0060b873-4862-45c0-a44f-9a3c301310d8" alt="login1" title="login1" width="200" height="400">
+
+- The user is greeted with a login page. They can log in with their credentials or sign up for an account if they do not have one already.
+
 <img src="https://github.com/user-attachments/assets/a6d992aa-9fd1-4f95-a85e-06101fbae5db" alt="login2" title="login2" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/aad24805-81a2-49f2-ac50-28fb394cba3f" alt="login3" title="login3" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/676e3cf1-43d0-4edd-8082-2003fc363be0" alt="login4" title="login4" width="200" height="400">
@@ -8,6 +11,9 @@
 <img src="https://github.com/user-attachments/assets/740cd8a4-8828-4339-9382-703f6f783430" alt="login6" title="login6" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/c28d5e08-e8f8-488c-b0f3-bba8458dc481" alt="login7" title="login7" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/9c5cfce6-ba61-4a23-8d4b-1640e04290cc" alt="login8" title="login8" width="200" height="400">
+
+- The user signs up for an account, entering a username and password.
+
 <img src="https://github.com/user-attachments/assets/d8cef355-84cb-4c74-ab04-7d4c7bd98d38" alt="login9" title="login9" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/fa47a690-635b-4eb6-96d5-450efb6ae1c9" alt="login10" title="login10" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/e90dd45a-73b7-42df-b4cf-b6268dc09b01" alt="login11" title="login11" width="200" height="400">
@@ -16,7 +22,7 @@
 <img src="https://github.com/user-attachments/assets/d3550e5e-0c98-41c0-88af-cb6ec673b869" alt="login14" title="login14" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
 
-
+- After the user logs in, they are greeted with a home page that shows mood events from other users they are following.
 
 ## Profile
 <img src="https://github.com/user-attachments/assets/8b154bfa-37ce-4198-a88b-b047ee8b8dd7" alt="profile1" title="profile1" width="200" height="400">
@@ -30,6 +36,7 @@
 <img src="https://github.com/user-attachments/assets/5ed0e13c-2702-4b26-8405-7b9d5d0714dd" alt="profile9" title="profile9" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="profile10" title="profile10" width="200" height="400">
 
+- The user adds a description to their profile and makes their account public, they have a unique username and their own profile (US 03.01.01).
 
 ## Log your Mood
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
@@ -48,14 +55,21 @@
 <img src="https://github.com/user-attachments/assets/d82f3157-8b97-4d60-adcf-534262a4e9ea" alt="lym15" title="lym15" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/ea61307b-82fb-4fb6-85ba-f6dd1b3a955d" alt="lym16" title="lym16" width="200" height="400">
 
-
-
+- Here, the user adds a mood event with an emotional state, an optional trigger, an optional social situation (US 01.01.01). The emotional states include confusion, anger, disgust, fear, happiness, sadness, shame and surprise (US 01.02.01) and there are corresponding emoticons and colours to depict these emotions (US 01.03.01).
+- The user can add a description for the mood event (US 02.01.01) and optionally add a photograph to explain if they click the media icon in the bottom right (US 02.02.01).
+- The information about the mood event is displayed, including the emoticons and colour, the description, the username of the user who posted the mood and their location (US 01.04.01).
 
 # Mood Map
 <img src="https://github.com/user-attachments/assets/ce027744-2655-485d-bc10-330f75f46780" alt="mm1" title="mm1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/e3d5be3a-db74-4206-a06c-19ead4473d62" alt="mm2" title="mm2" width="200" height="400">
+
+- Here, the user views the location of the mood event they recently posted (US 06.01.01).
+
 <img src="https://github.com/user-attachments/assets/a0fd61cd-d3b4-43bc-ad86-3a5a4e711c08" alt="mm3" title="mm3" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/635fcada-d1db-4d6d-8af7-cdd155d55d8c" alt="mm4" title="mm4" width="200" height="400">
+
+- The user navigates to view the location of the mood events their friends have posted (US 06.04.01).
+
 <img src="https://github.com/user-attachments/assets/25d51e1a-394b-41a3-81c7-08c2b230dd2f" alt="mm5" title="mm5" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/d6d78d2e-0248-4120-a678-768d2b45c6f8" alt="mm6" title="mm6" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/746c87d0-aedd-4b6f-b7b7-a5619f8d53fb" alt="mm7" title="mm7" width="200" height="400">
