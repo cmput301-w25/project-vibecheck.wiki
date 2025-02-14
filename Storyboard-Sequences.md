@@ -51,9 +51,23 @@
 <img src="https://github.com/user-attachments/assets/0ae843a8-298c-44a7-ab70-a1ef46f97842" alt="sendrequest6" title="sendrequest6" width="200" height="400">
 
 
+## Receive Friend Request
+
+<img src="https://github.com/user-attachments/assets/a02e6c5e-59b0-4bd3-892e-b91d68d4f62a" alt="friendreq1" title="friendreq1" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/9e15d9c1-d975-4ce6-aeea-12004a37e7f7" alt="friendreq2" title="friendreq2" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/cff94077-d98b-45d2-8905-765136226a91" alt="friendreq3" title="friendreq3" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/0cf47214-c2d6-41f2-a598-4aac659e53f9" alt="friendreq4" title="friendreq4" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/adc55813-c745-4635-b8ac-6f5cb0e9a2b0" alt="friendreq5" title="friendreq5" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/e39c7275-2c70-4746-ada3-2391d1e4e00b" alt="friendreq6" title="friendreq6" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/bf2245cd-be05-4dcf-b514-5a0181a6a77e" alt="friendreq7" title="friendreq7" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/109093a7-c078-4176-99e6-83b22a39712a" alt="friendreq8" title="friendreq8" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/a7aa9a0d-bca8-4e79-bf86-792c9231770b" alt="friendreq9" title="friendreq9" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/4c4c8a45-7222-4234-a276-bd14caa128ac" alt="friendreq10" title="friendreq10" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/1212b985-ef32-491b-985f-0f239d3d1013" alt="friendreq11" title="friendreq11" width="200" height="400">
 
 
-## Log your Mood
+
+## Log Your Mood
 
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/a6366bbb-2f46-42f6-9998-a05a9dc0dca2" alt="lym2" title="lym2" width="200" height="400">
