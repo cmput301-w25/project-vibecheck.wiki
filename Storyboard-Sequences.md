@@ -64,7 +64,7 @@
 <img src="https://github.com/user-attachments/assets/b6ef8f5e-d00c-474d-a89b-8aeb2ada6b0c" alt="lym23" title="lym23" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/c72a367f-0dff-4ccc-8d21-7d3ebb259a20" alt="lym24" title="lym24" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/11115a64-d3f4-425a-928e-a07b336d2589" alt="lym25" title="lym25" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/ea61307b-82fb-4fb6-85ba-f6dd1b3a955d" alt="lym26" title="lym26" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/8c1a726c-a5cc-4f8c-842c-1f85ee94843d" alt="lym26" title="lym26" width="200" height="400">
 
 
 - Here, the user adds a mood event with an emotional state, an optional trigger, an optional social situation (US 01.01.01). The emotional states include confusion, anger, disgust, fear, happiness, sadness, shame and surprise (US 01.02.01) and there are corresponding emoticons and colours to depict these emotions (US 01.03.01).
