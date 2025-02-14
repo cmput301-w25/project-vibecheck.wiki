@@ -20,7 +20,7 @@
 <img src="https://github.com/user-attachments/assets/27a04004-dc0d-49a1-b57a-074b1faf6fda" alt="login12" title="login12" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/8696faff-0f9a-4be8-aed1-24d6a67dbd8a" alt="login13" title="login13" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/d3550e5e-0c98-41c0-88af-cb6ec673b869" alt="login14" title="login14" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="login15" title="login15" width="200" height="400">
 
 - After the user logs in, they are greeted with a home page that shows mood events from other users they are following.
 
@@ -35,6 +35,7 @@
 <img src="https://github.com/user-attachments/assets/f3acdf35-2e74-4d11-9cdb-47411e144187" alt="profile8" title="profile8" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/5ed0e13c-2702-4b26-8405-7b9d5d0714dd" alt="profile9" title="profile9" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="profile10" title="profile10" width="200" height="400">
+
 
 - The user adds a description to their profile and makes their account public, they have a unique username and their own profile (US 03.01.01).
 
@@ -51,16 +52,27 @@
 <img src="https://github.com/user-attachments/assets/fc83b52c-5a13-4206-8f18-35a7faffdbd2" alt="lym11" title="lym11" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/77c63a64-f887-4304-a652-1708da0c5275" alt="lym12" title="lym12" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/93d0a072-519e-4bda-a059-45681ce68906" alt="lym13" title="lym13" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/cc1b2bb5-de77-429e-b0a0-4bd811c809fc" alt="lym14" title="lym14" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/d82f3157-8b97-4d60-adcf-534262a4e9ea" alt="lym15" title="lym15" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/ea61307b-82fb-4fb6-85ba-f6dd1b3a955d" alt="lym16" title="lym16" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/85d1a790-ad9b-43d0-b30c-ad7cf40936aa" alt="lym14" title="lym14" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/01a80dc6-7369-4a25-be0d-d8f5578ca3f5" alt="lym15" title="lym15" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/0d7d180a-3870-4f0e-9c86-6c0c0be3045f" alt="lym16" title="lym16" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/571234ff-d645-4173-991a-b8e7bee5c165" alt="lym17" title="lym17" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/fcb93e38-9a49-4c94-a07d-2642a6583fbd" alt="lym18" title="lym18" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/00007f27-f791-4fdf-b175-a7cc76b4e888" alt="lym19" title="lym19" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/95c7ee3b-ab24-4a9a-abb8-d37037ba0f23" alt="lym20" title="lym20" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/ef1f029c-de8c-4b5c-8d46-0d4c0be93e67" alt="lym21" title="lym21" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/3bb14043-8930-4ccb-bb39-f35944085f19" alt="lym22" title="lym22" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/b6ef8f5e-d00c-474d-a89b-8aeb2ada6b0c" alt="lym23" title="lym23" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/c72a367f-0dff-4ccc-8d21-7d3ebb259a20" alt="lym24" title="lym24" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/11115a64-d3f4-425a-928e-a07b336d2589" alt="lym25" title="lym25" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/8c1a726c-a5cc-4f8c-842c-1f85ee94843d" alt="lym26" title="lym26" width="200" height="400">
+
 
 - Here, the user adds a mood event with an emotional state, an optional trigger, an optional social situation (US 01.01.01, ). The emotional states include confusion, anger, disgust, fear, happiness, sadness, shame and surprise (US 01.02.01) and there are corresponding emoticons and colours to depict these emotions (US 01.03.01).
 - The user can add a description for the mood event (US 02.01.01) and optionally add a photograph to explain if they click the media icon in the bottom right (US 02.02.01).
 - The information about the mood event is displayed, including the emoticons and colour, the description, the username of the user who posted the mood and their location (US 01.04.01).
 - - The user can see the mood events of the people they have followed (US 05.03.01).
 
-# Mood Map
+## Mood Map
 <img src="https://github.com/user-attachments/assets/ce027744-2655-485d-bc10-330f75f46780" alt="mm1" title="mm1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/e3d5be3a-db74-4206-a06c-19ead4473d62" alt="mm2" title="mm2" width="200" height="400">
 
@@ -85,31 +97,19 @@
 - The user can filter the mood map by mood and by location (US 06.02.01, US 06.03.01, US 06.04.01).
 
 ## Mood History and Location
-<img src="https://github.com/user-attachments/assets/8f3d31b6-9249-4639-95b7-ff1c176ea04d" alt="history1" title="history1" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/350732b7-06df-4d35-8683-ef0f632f28fc" alt="history2" title="history2" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/98a284ef-4c4f-4772-ac00-c83e3fed21c3" alt="history3" title="history3" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/62bdaa74-8b2d-4548-bdd7-c3a0d5f0ed59" alt="history4" title="history4" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/f447e45f-f6ea-446e-a1d0-a836bc475767" alt="history5" title="history5" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/877f8814-1d68-4787-a42e-045fe423e04d" alt="history6" title="history6" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/38f50170-63d7-4995-b58a-5e3b54300cd0" alt="history7" title="history7" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/a2656b38-79e5-44f3-86a2-8782aed5ab55" alt="history8" title="history8" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/17a8e8aa-3b4f-4692-b84d-565dd95960e4" alt="history9" title="history9" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/0d7d180a-3870-4f0e-9c86-6c0c0be3045f" alt="history10" title="history10" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/571234ff-d645-4173-991a-b8e7bee5c165" alt="history11" title="history11" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/fcb93e38-9a49-4c94-a07d-2642a6583fbd" alt="history12" title="history12" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/00007f27-f791-4fdf-b175-a7cc76b4e888" alt="history13" title="history13" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/95c7ee3b-ab24-4a9a-abb8-d37037ba0f23" alt="history14" title="history14" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/ef1f029c-de8c-4b5c-8d46-0d4c0be93e67" alt="history15" title="history15" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/3bb14043-8930-4ccb-bb39-f35944085f19" alt="history16" title="history16" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/5cfa330b-a1d6-410e-b355-2b70b5bf3c07" alt="history17" title="history17" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/3b81b981-dedc-4f25-9aad-2e7b76689b10" alt="history18" title="history18" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/9377f710-cfac-4030-9f3f-5acc64cdff66" alt="history19" title="history19" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/8adf343e-7f74-4034-96f9-e3490faa9e8b" alt="history20" title="history20" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/19c37683-0115-4df6-bf36-5f7634a089ef" alt="history21" title="history21" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/0638dc26-87f4-4b9d-8ed4-fe7af889aea2" alt="history22" title="history22" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/d81721ed-17b8-497a-96e4-68866f90bdb0" alt="history23" title="history23" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/18d5cb77-e584-41f3-b186-6ea38d0fb7e0" alt="history24" title="history24" width="200" height="400">
-
-- The mood history is sorted by date and time in reverse chronological order, as the most recent event is first (US 04.01.01).
-- The user can filter their mood history by location.
-- The user has the ability to specific that the social situation is one of: alone, with one other person, with two to several people, or with a crowd (US 02.04.01).
+<img src="https://github.com/user-attachments/assets/54a0e307-1680-426e-a318-6d8b0bd84466" alt="history1" title="history1" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/ece187bc-5156-4237-a1de-b36be079350c" alt="history2" title="history2" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/99928569-76be-4b8b-afde-872cb20c521b" alt="history3" title="history3" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/35c0eae5-bc9e-4abc-b4e1-6a5cbf4c05eb" alt="history4" title="history4" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/550846f6-7e53-4481-af35-209095b0853d" alt="history5" title="history5" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/2a1df456-1b8a-46a3-9b0b-89c1b03cad82" alt="history6" title="history6" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/5ab78dad-7a6a-4dac-9a8b-564b5f5a4d1d" alt="history7" title="history7" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/537a3d3b-68bd-427a-b427-31efa2030129" alt="history8" title="history8" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/c4bbedfa-0e56-435a-a4c3-799d0bbb52f4" alt="history9" title="history9" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/1c3898b7-49c7-4791-8f92-0452272e9f36" alt="history10" title="history10" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/8ca4da2d-fcd6-4056-a9eb-d306019861b1" alt="history11" title="history11" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/21f87ef9-131a-4a15-bfa3-e0f907e53208" alt="history12" title="history12" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/06feb3a2-530f-4e4e-9a93-c927383f44c3" alt="history13" title="history13" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/b6138f8c-daf1-4c3e-9490-0459055c6a65" alt="history14" title="history14" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/abf92c6e-ad2f-46f8-b66d-ded5d6103a68" alt="history15" title="history15" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/88bfe243-e284-43d0-914d-6844f0704ffc" alt="history16" title="history16" width="200" height="400">
