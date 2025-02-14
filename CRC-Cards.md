@@ -117,7 +117,7 @@
 ### ProfileActivity
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
-| `Display profile photo, display name, follower count and following count of participant(that is not the user)` | `Profile` |
+| `Display profile photo, display name, follower count and following count of another user` | `Profile` |
 | `Display following status Send Request(Unfollowed)/Pending/Following` |  |
 | `Send Request view must be clickable and when clicked must send follow request to user` |  |
 | `Shows mood history of participant if they are followed, an image of a lock otherwise` |  |
