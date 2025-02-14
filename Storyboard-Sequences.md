@@ -1,5 +1,5 @@
-## VibeCheck Storyboard Sequences
-# Signup/Login
+# VibeCheck Storyboard Sequences
+## Signup/Login
 <img src="https://github.com/user-attachments/assets/0060b873-4862-45c0-a44f-9a3c301310d8" alt="login1" title="login1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/a6d992aa-9fd1-4f95-a85e-06101fbae5db" alt="login2" title="login2" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/aad24805-81a2-49f2-ac50-28fb394cba3f" alt="login3" title="login3" width="200" height="400">
@@ -17,7 +17,7 @@
 <img src="https://github.com/user-attachments/assets/53f8b69d-6df8-4e3e-b9f8-b51f24270910" alt="login15" title="login15" width="200" height="400">
 
 
-# Log your Mood
+## Log your Mood
 <img src="https://github.com/user-attachments/assets/b42dbb9b-ac95-454f-84c8-b5513daf8232" alt="lym1" title="lym1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/a6366bbb-2f46-42f6-9998-a05a9dc0dca2" alt="lym2" title="lym2" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/26fffa33-6506-4ce9-9166-f732176bb3ab" alt="lym3" title="lym3" width="200" height="400">
@@ -34,7 +34,7 @@
 <img src="https://github.com/user-attachments/assets/d82f3157-8b97-4d60-adcf-534262a4e9ea" alt="lym15" title="lym15" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/ea61307b-82fb-4fb6-85ba-f6dd1b3a955d" alt="lym16" title="lym16" width="200" height="400">
 
-# Profile
+## Profile
 <img src="https://github.com/user-attachments/assets/b256a596-a3b3-48ca-907c-04fdd107e70e" alt="profile1" title="profile1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/8130e96f-9f4d-41f1-8712-b92ff8352aca" alt="profile2" title="profile2" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/c7c9edba-2eea-4cab-97d7-ea73d3a60341" alt="profile3" title="profile3" width="200" height="400">
@@ -44,5 +44,10 @@
 <img src="https://github.com/user-attachments/assets/634f2b0c-0238-485e-a342-a0927bb9e0d3" alt="profile7" title="profile7" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/f3acdf35-2e74-4d11-9cdb-47411e144187" alt="profile8" title="profile8" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/5ed0e13c-2702-4b26-8405-7b9d5d0714dd" alt="profile9" title="profile9" width="200" height="400">
-<img src="https://github.com/user-attachments/assets/49edbd7a-d304-448e-8351-81fde592e048" alt="profile10" title="profile10" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/51782826-ebeb-4ad7-989a-f01aa9eb2b82" alt="profile10" title="profile10" width="200" height="400">
+
+
+
+
+# Mood Map
 
