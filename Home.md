@@ -1,4 +1,15 @@
 # VibeCheck Wiki
+
+Name | CCID | GitHub Username
+-- | -- | --
+Mohammed Al Robiay | malrobia | moeongit
+Seeratpreet Kaur | seeratpr | seeratkaursamra
+Shza El Maadawy | shza | SamyKader
+Joel Omari | mwananko | Joel-III
+Oliver Moore | ormoore | OliverMoore13
+Titobiloluwa Adeniji | titobilo | tadeniji3
+
+
 ## Meeting #1 - Jan 29, 2025
 - Created a GitHub repository for Lab 4 and completed it.
 - Agreed on a date to complete Project Part 1.
@@ -16,3 +27,5 @@
   3. "Mental Health Aid" resource for users exhibiting high rates of negative emotions (eg. anger, sadness, depression) and users
      in harmful social situations.
 - Agreed to make strides in coding portion of assignment over reading week.
+
+**Planned for what we'll have done after reading week**
