@@ -57,7 +57,7 @@
 | `Allow user to cancel or confirm photo by pressing corresponding buttons` |  |
 
 
-## MoodHistory
+## Mood History
 ### MoodHistory
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
