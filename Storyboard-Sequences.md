@@ -71,7 +71,7 @@
 - The user can add a description for the mood event (US 02.01.01) and optionally add a photograph to explain if they click the media icon in the bottom right (US 02.02.01).
 - The information about the mood event is displayed, including the emoticons and colour, the description, the username of the user who posted the mood and their location (US 01.04.01).
 
-# Mood Map
+## Mood Map
 <img src="https://github.com/user-attachments/assets/ce027744-2655-485d-bc10-330f75f46780" alt="mm1" title="mm1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/e3d5be3a-db74-4206-a06c-19ead4473d62" alt="mm2" title="mm2" width="200" height="400">
 
