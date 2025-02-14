@@ -50,4 +50,17 @@
 
 
 # Mood Map
-
+<img src="https://github.com/user-attachments/assets/ce027744-2655-485d-bc10-330f75f46780" alt="mm1" title="mm1" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/e3d5be3a-db74-4206-a06c-19ead4473d62" alt="mm2" title="mm2" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/a0fd61cd-d3b4-43bc-ad86-3a5a4e711c08" alt="mm3" title="mm3" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/635fcada-d1db-4d6d-8af7-cdd155d55d8c" alt="mm4" title="mm4" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/25d51e1a-394b-41a3-81c7-08c2b230dd2f" alt="mm5" title="mm5" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/d6d78d2e-0248-4120-a678-768d2b45c6f8" alt="mm6" title="mm6" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/746c87d0-aedd-4b6f-b7b7-a5619f8d53fb" alt="mm7" title="mm7" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/135a9b58-c809-4f7c-82a1-c07aa39227e8" alt="mm8" title="mm8" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/53f576fb-0cdb-442f-b071-491cf68cbcaa" alt="mm9" title="mm9" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/4b3ab012-c8ab-4a7e-a534-beb89a6d0878" alt="mm10" title="mm10" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/c4a42528-838d-46b6-bbd4-d4c72df796e1" alt="mm11" title="mm11" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/ffaddaec-bf49-4321-b2ec-d49883ed737c" alt="mm12" title="mm12" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/bed8413a-ceca-43d0-9888-60af7a07781f" alt="mm13" title="mm13" width="200" height="400">
+<img src="https://github.com/user-attachments/assets/bedf2192-4016-4c54-8335-3ac224e1615b" alt="mm14" title="mm14" width="200" height="400">
