@@ -55,9 +55,10 @@
 <img src="https://github.com/user-attachments/assets/d82f3157-8b97-4d60-adcf-534262a4e9ea" alt="lym15" title="lym15" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/ea61307b-82fb-4fb6-85ba-f6dd1b3a955d" alt="lym16" title="lym16" width="200" height="400">
 
-- Here, the user adds a mood event with an emotional state, an optional trigger, an optional social situation (US 01.01.01). The emotional states include confusion, anger, disgust, fear, happiness, sadness, shame and surprise (US 01.02.01) and there are corresponding emoticons and colours to depict these emotions (US 01.03.01).
+- Here, the user adds a mood event with an emotional state, an optional trigger, an optional social situation (US 01.01.01, ). The emotional states include confusion, anger, disgust, fear, happiness, sadness, shame and surprise (US 01.02.01) and there are corresponding emoticons and colours to depict these emotions (US 01.03.01).
 - The user can add a description for the mood event (US 02.01.01) and optionally add a photograph to explain if they click the media icon in the bottom right (US 02.02.01).
 - The information about the mood event is displayed, including the emoticons and colour, the description, the username of the user who posted the mood and their location (US 01.04.01).
+- - The user can see the mood events of the people they have followed (US 05.03.01).
 
 # Mood Map
 <img src="https://github.com/user-attachments/assets/ce027744-2655-485d-bc10-330f75f46780" alt="mm1" title="mm1" width="200" height="400">
@@ -81,6 +82,7 @@
 <img src="https://github.com/user-attachments/assets/bed8413a-ceca-43d0-9888-60af7a07781f" alt="mm13" title="mm13" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/bedf2192-4016-4c54-8335-3ac224e1615b" alt="mm14" title="mm14" width="200" height="400">
 
+- The user can filter the mood map by mood and by location (US 06.02.01, US 06.03.01, US 06.04.01).
 
 ## Mood History and Location
 <img src="https://github.com/user-attachments/assets/8f3d31b6-9249-4639-95b7-ff1c176ea04d" alt="history1" title="history1" width="200" height="400">
@@ -108,3 +110,6 @@
 <img src="https://github.com/user-attachments/assets/d81721ed-17b8-497a-96e4-68866f90bdb0" alt="history23" title="history23" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/18d5cb77-e584-41f3-b186-6ea38d0fb7e0" alt="history24" title="history24" width="200" height="400">
 
+- The mood history is sorted by date and time in reverse chronological order, as the most recent event is first (US 04.01.01).
+- The user can filter their mood history by location.
+- The user has the ability to specific that the social situation is one of: alone, with one other person, with two to several people, or with a crowd (US 02.04.01).
