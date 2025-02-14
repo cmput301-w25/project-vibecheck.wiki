@@ -9,24 +9,23 @@
 ### MoodHistory
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
-| `Listing user’s mood events or the most recent mood events of the participants a user follows` | `MoodEvent` |
-| `Displaying additional information of a mood on demand` | `Profile` |
-| `Facilitating the editing and deletion of mood events.`| `MoodMap` |
-| `Stores list of mood events that should be sorted by date and time in reverse chronological order`| `FollowerManager` |
-| `List of mood events should be filterable by recency(happened this week), emotional state and the “reason why” text containing a certain word.`|  |
-| `Synchronize mood event deletions and edits with the database`|  |
+| `Stores user’s mood events or the most recent mood events of the participants a user follows` | `MoodEvent` |
+| `Sorts list of mood events by date and time in reverse chronological order`| `FollowerManager` |
+| | `Profile` |
+| | `MoodMap` |
+
 
 ### MoodMap
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
 | `Stores map with pinned locations of mood events of the user or followed participants.` | `MoodHistory` |
 | `Pins should correspond to the filters on the mood history of the user or mood history of followed participants` |  |
-| `Allows the user to see the most recent mood events of participants within 5km of their current location` |  |
+| `Allow the user to see the most recent mood events of participants within 5km of their current location` |  |
 
 ### Profile
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
-| `Stores username, password, personal info, mood history, follower list, following manager and user settings(public/private, notifications enabled/disabled) of a particular participant` | `MoodHistory` |
+| `Stores username,display name, password, personal info, mood history, follower list, following manager and user settings(public/private, notifications enabled/disabled) of a particular participant` | `MoodHistory` |
 |  | `FollowerManager` |
 
 ### FollowerManager
@@ -41,4 +40,79 @@
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
 | `Stores emoticon image` | `MoodEvent` |
+
+
+### LoginActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Have text fields to enter username and password` | `Profile` |
+| `Check if username and password pair match a pair in the database` | `SignupActivity` |
+| `Have sign-up link` |  |
+| `Contains login button` |  |
+| `Getting profile data from the database` |  |
+
+### SignupActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Have text fields to enter username and password and password confirmation` | `Profile` |
+| `Create profile` | `LoginActivity` |
+| `Add created profile to database` |  |
+| `Contains "Sign up" button` |  |
+
+### DashboardActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Lists user’s mood events and the most recent mood events of the participants a user follows` | `MoodHistory` |
+| `Displaying additional information of a mood on demand` |  |
+| `Facilitating the editing and deletion of mood events.`|  |
+| `Contains filter button`|  |
+| `List of mood events should be filterable by recency(happened this week), emotional state and the “reason why” text containing a certain word.`|  |
+| `Synchronize mood event deletions and edits with the database`|  |
+
+### LogYourMoodActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Contains drop-down bar to select mood` | `MoodEvent` |
+| `Contains text field to enter mood description` | `MoodHistory` |
+| `Contains field to optionally select social situation`|  |
+| `Contains field to optionally enter a Trigger`|  |
+| `Contains button to add a photo`|  |
+| `Creates a mood event`|  |
+| `Adds mood event to user's MoodHistory`|  |
+
+### MoodDropdownActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `List radio buttons for each emotion and associated emoticon` | `LogYourMoodActivity` |
+| `Allow the user to select how they are feeling` | `Emoticon` |
+
+### SocialSituationSelectionActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `List radio buttons for each social situation` | `LogYourMoodActivity` |
+| `Allow the user to select the social situation` |  |
+
+### ProfileManagerActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Displays username, profile photo, display name, follower count and following count of user` | `Profile` |
+| `Allow user to edit their personal info` |  |
+| `Allow user to toggle their account between Public and Private by pressing a toggle button` |  |
+| `Allow user to toggle notifications to be enabled/disabled by pressing a toggle button` |  |
+| `Allow user to log out at the press of a button` |  |
+
+### PublicPopouActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Prompts the user to confirm if they want to go public by pressing Yes or No buttons` | `ProfileManagerActivity` |
+
+### ProfileActivity
+| Responsibilities      | Collaborators         |
+| --------------------- | --------------------- |
+| `Display profile photo, display name, follower count and following count of user` | `Profile` |
+| `Display following status Send Request(Unfollowed)/Pending/Following` | `MoodHistory` |
+| `Send Request view must be clickable and when clicked must send follow request to user` |  |
+| `Shows mood history of participant if they are followed, an image of a lock otherwise` |  |
+| `Allow user to log out at the press of a button` |  |
+
 
