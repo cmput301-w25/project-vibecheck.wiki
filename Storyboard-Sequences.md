@@ -99,7 +99,7 @@
 
 - The user can filter the mood map by mood and by location (US 06.02.01, US 06.03.01, US 06.04.01).
 
-## Mood History and Location
+## Mood History
 
 <img src="https://github.com/user-attachments/assets/54a0e307-1680-426e-a318-6d8b0bd84466" alt="history1" title="history1" width="200" height="400">
 <img src="https://github.com/user-attachments/assets/ece187bc-5156-4237-a1de-b36be079350c" alt="history2" title="history2" width="200" height="400">
