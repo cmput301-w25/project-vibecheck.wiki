@@ -127,7 +127,7 @@
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
 | `Displays username, profile photo, display name, follower count and following count of user` | `Profile` |
-| `Allow user to edit their personal info` | `PublicPopouActivity` |
+| `Allow user to edit their personal info` | `PublicPopoupActivity` |
 | `Allow user to toggle their account between Public and Private by pressing a toggle button` |  |
 | `Allow user to toggle notifications to be enabled/disabled by pressing a toggle button` |  |
 | `Allow user to log out at the press of a button` |  |
