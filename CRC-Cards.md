@@ -106,7 +106,7 @@
 ### Profile
 | Responsibilities      | Collaborators         |
 | --------------------- | --------------------- |
-| `Stores username,display name, password, personal info, mood history, follower list, following manager and user settings(public/private, notifications enabled/disabled) of a particular participant` | `MoodHistory` |
+| `Stores username, display name, password, personal info, mood history, follower list,following list and user settings(public/private, notifications enabled/disabled) of a particular participant` | `MoodHistory` |
 |  | `FollowerManager` |
 |  | `LoginActivity` |
 |  | `ProfileManagerActivity` |
