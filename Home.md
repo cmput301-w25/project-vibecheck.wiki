@@ -29,3 +29,9 @@ Titobiloluwa Adeniji | titobilo | tadeniji3
 - Agreed to make strides in coding portion of assignment over reading week.
 
 **Planned for what we'll have done after reading week**
+
+
+## Meeting #3 - Feb 18, 2025
+- Brief virtual check in to see what we can do over reading week
+- Discussed FireBase and expected deliverables
+- Not much to complete until specifications of Project Part 3 are released
