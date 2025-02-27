@@ -35,3 +35,14 @@ Titobiloluwa Adeniji | titobilo | tadeniji3
 - Brief virtual check in to see what we can do over reading week
 - Discussed FireBase and expected deliverables
 - Not much to complete until specifications of Project Part 3 are released
+
+
+## Meeting #4 - Feb 26, 2025
+- Discussing division of tasks
+- 40% deliverables: Profile section, Mood section, 
+- Halfway deliverables: 13 small, 14 medium... Even distribution, approx 2 small, 2.5 medium per person
+- Also need to decide:
+### Project Part 3 Tasks for Each Person:
+- Seerat - profile section, US 03.01.01
+- Oliver - Update Meeting notes, User Mockup/Storyboard updates
+- 
