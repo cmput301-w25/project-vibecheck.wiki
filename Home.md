@@ -23,7 +23,7 @@ Titobiloluwa Adeniji | titobilo | tadeniji3
 - Discussed expectations going forward.
 - Brainstormed "WOW" factor ideas:
   1. "Mood Music" option for user to share whatever song connects best to their current mood, using Spotify/music player link.
-  2. "Mood Tapestry" option, each month users can see how their mood changed throughout the month, possibly in combination with idea #3.
+  2. "Mood Tapestry" option, each month users can see how their mood changed throughout the month, possibly in combination with idea #3. HIGHLIGHTED
   3. "Mental Health Aid" resource for users exhibiting high rates of negative emotions (eg. anger, sadness, depression) and users
      in harmful social situations.
 - Agreed to make strides in coding portion of assignment over reading week.
