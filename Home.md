@@ -54,24 +54,19 @@ Task #'s 51, 55, 75, 76, 99
 ### For Project Part 3 Deliverables 3,4,5,6,7,8 (Taken from Eclass)\
 
 Code Documentation: EACH group member can provide their own comments/Javadocs for their coding contributions.
+->For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
-For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
+Test Cases: UNASSIGNED.
+->Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
-Test Cases: UNASSIGNED
-
-Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
-
-Object-Oriented Design: UNASSIGNED
-Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
+Object-Oriented Design: UNASSIGNED.
+->Document your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
 
 Product Backlog: EACH group member updates their completed backlog tasks as they are completed, ASSIGN 1-2 person(s) to double check/ensure completion prior to deadline.
+->Update the requirements as appropriate. Note which user stories are done at this checkpoint.
 
-Update the requirements as appropriate. Note which user stories are done at this checkpoint.
-
-User Interface Mockups and Storyboard Sequences: OLIVER and possibly one additional person
-
-Update these diagrams as appropriate.
+User Interface Mockups and Storyboard Sequences: OLIVER and possibly one additional person.
+->Update these diagrams as appropriate.
 
 Sprint Planning and Reviews: UNASSIGNED
-
-Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+->Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
