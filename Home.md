@@ -51,7 +51,7 @@ Task #'s 51, 55, 75, 76, 99
 - Shza - Task #'s
 - UNASSIGNED TASKS: 81(S), 77(M), 66(M), 61(M), 60(M), 54(S), 49(S), and additional Project Part 3 deliverables as found below.
 
-### For Project Part 3 Deliverables 3,4,5,6,7,8 (Taken from Eclass)\
+### For Project Part 3 Deliverables 3,4,5,6,7,8 (Taken from Eclass)
 
 Code Documentation: EACH group member can provide their own comments/Javadocs for their coding contributions.
 ->For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
