@@ -45,4 +45,4 @@ Titobiloluwa Adeniji | titobilo | tadeniji3
 ### Project Part 3 Tasks for Each Person:
 - Seerat - profile section, US 03.01.01
 - Oliver - Update Meeting notes, User Mockup/Storyboard updates
-- 
+- Mohammed - Save Photos with Mood, Reject files that are too large, Notification for following, Approve or deny follow, Network connectivity in the app
