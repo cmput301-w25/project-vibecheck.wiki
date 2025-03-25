@@ -81,3 +81,14 @@ User Interface Mockups and Storyboard Sequences: OLIVER and possibly one additio
 Sprint Planning and Reviews: UNASSIGNED
 
 ->Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
+
+
+## Meeting #5 - March 5, 2025
+
+
+
+## Meeting #6 - March 12, 2025
+
+
+
+## Meeting #7 - March 19, 2025
