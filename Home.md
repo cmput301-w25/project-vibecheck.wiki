@@ -84,11 +84,29 @@ Sprint Planning and Reviews: UNASSIGNED
 
 
 ## Meeting #5 - March 5, 2025
-
+- Discussed being behind schedule, began work on a plan to finish our Project Part 3 submission in time
+- Distributed urgent tasks as best we could, though due to a sudden total change in our backlog, this was not easy as many tasks that should have been priorities were not
+- Rallied to get as much done as possible in the days leading up to the Part 3 deadline
 
 
 ## Meeting #6 - March 12, 2025
-
+- Demo for Project Part 3, overall happy with what was complete in a short timeframe
+- Discussed where our group was having struggles, what needs to be done for course correction
+- Agreed that lack of a well made backlog was a big issue, Oliver completely redid the backlog tasks after this meeting
+- Evenly distributed new backlog tasks among the remaining group members
 
 
 ## Meeting #7 - March 19, 2025
+- Shza departed the group/class due to external reasons
+- Received and noted constructive criticism from our group's TA
+- Discussed progress and set a timeline/stretch goals going forward until next Wednesday
+- Set timeline goals for what should be completed by Friday, Monday, and Wednesday by each group member
+- Agreed to a short progress check-in meeting on Monday 
+
+
+## Meeting #8 - March 24, 2025
+- Short progress check-in meeting
+- Overall progressing well, some tasks ahead of schedule and some tasks slightly behind due to the need to update other areas of the project first
+- Discussed the need for more activity/participation in github (eg. Confirming pulls to main branch, group members closing their assigned tasks in the backlog)
+- Plan for Tuesday: Group members should be pushing their updates to their respective branches, begin merging process, possible quick meeting to discuss WOW factor implementation (either mood tapestry if we feel there is time or mood music if we're short on time)
+- Plan for Wednesday: Lab meeting, discuss progress. Ideally all group members updates are pushed and merged with the main branch by 4pm Wednesday to access progress during lab meeting. Plan final days before submission deadline.
