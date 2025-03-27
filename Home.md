@@ -110,3 +110,12 @@ Sprint Planning and Reviews: UNASSIGNED
 - Discussed the need for more activity/participation in github (eg. Confirming pulls to main branch, group members closing their assigned tasks in the backlog)
 - Plan for Tuesday: Group members should be pushing their updates to their respective branches, begin merging process, possible quick meeting to discuss WOW factor implementation (either mood tapestry if we feel there is time or mood music if we're short on time)
 - Plan for Wednesday: Lab meeting, discuss progress. Ideally all group members updates are pushed and merged with the main branch by 4pm Wednesday to access progress during lab meeting. Plan final days before submission deadline.
+
+
+## Meeting #9 - March 27, 2025
+- Final lab meeting before Project Part 4 Submission.
+- Struggled to show progress in a demo to TA due to a sudden brand new error no one had seen before, restarted android studio and that fixed the problem. Noted due to spending over 20 minutes trying to figure out what was wrong only for a restart to fix it immediately and that's really funny.
+- Went over final goals, things to focus on/prioritize with group TA.
+- Discussed focusing on an easier WOW factor, messaged the TA after the meeting to see if a new idea may work.
+- Redistributed some tasks to better organize for the final stretch.
+- Project is going in a good direction, but may need to clarify a few things with the group tomorrow.
