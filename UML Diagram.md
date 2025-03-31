@@ -16,4 +16,6 @@ Note that `#` indicates an attribute, class, etc. is protected.
 
 ## Mood Map
 
+![alt text](<UML Pictures/UML Mood Map.drawio.png>)
+
 ## Search For Users
