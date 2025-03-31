@@ -2,9 +2,9 @@
 
 Note that `#` indicates an attribute, class, etc. is protected.
 
-## Login
+## Login/SignUp
 
-## Signup
+![Login/Signup](<UML Pictures/UML Login Signup.png>)
 
 ## Mood Event
 
@@ -12,7 +12,7 @@ Note that `#` indicates an attribute, class, etc. is protected.
 
 ## Home
 
-![Home Page](<UML Home Page.png>)
+![Home Page](<UML Pictures/UML Home Page.png>)
 
 ## Mood Map
 
