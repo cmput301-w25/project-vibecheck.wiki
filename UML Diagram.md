@@ -12,7 +12,7 @@ Note that `#` indicates an attribute, class, etc. is protected.
 
 ## Home
 
-![HomePAge](<UML Home Page.png>)
+![Home Page](<UML Home Page.png>)
 
 ## Mood Map
 
