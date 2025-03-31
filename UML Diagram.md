@@ -12,7 +12,7 @@ Note that `#` indicates an attribute, class, etc. is protected.
 
 ## Home
 
-![alt text](<Project VibeCheck UML Diagram.drawio.png>)
+![HomePAge](<UML Home Page.png>)
 
 ## Mood Map
 
