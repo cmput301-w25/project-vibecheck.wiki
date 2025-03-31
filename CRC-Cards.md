@@ -23,23 +23,12 @@
 
 ## Mood Event
 
-### Emoticon
-
-| Responsibilities        | Collaborators             |
-| ----------------------- | ------------------------- |
-| `Stores emoticon image` | `Mood`                    |
-|                         | `MapActivity`             |
-|                         | `MoodHistory`             |
-|                         | `MoodHistoryActivity`     |
-|                         | `MoodHistoryEntry`        |
-|                         | `MoodHistoryEntryAdapter` |
-
 ### Mood
 
 | Responsibilities                                                                                                                                                              | Collaborators          |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
 | `Tracking mood events and their associated information (emotional state, social situation, date and time, description (optional), location (optional) and image (optional)).` | `MoodHistory`          |
-| `Emotional state are from a preset selection of states`                                                                                                                       | `Emoticon`             |
+| `Emotional state are from a preset selection of states`                                                                                                                       | `MoodUtils`            |
 | `Social situation must be from a preset selection of situations(alone, with one other person, with two to several people, or with a crowd)`                                   |                        |
 | `Enforce size of photo to be less than 65536 bytes`                                                                                                                           | `AddMoodEventActivity` |
 |                                                                                                                                                                               | `PhotoUtils`           |
@@ -50,7 +39,6 @@
 | ------------------------------------------------------------------------- | ------------- |
 | `Contains drop-down bar to select a mood`                                 | `Mood`        |
 | `Uses emoticons and colours to aid in representing a mood`                | `MoodUtils`   |
-|                                                                           | `Emoticon`    |
 | `Contains text field to enter mood description`                           | `MoodHistory` |
 | `Contains field to optionally select social situation`                    | `Mood`        |
 | `Contains button to add a photo`                                          | `PhotoUtils`  |
