@@ -1,4 +1,4 @@
-# UML Diagram
+# UML Diagrams
 
 Note that `#` indicates an attribute, class, etc. is protected.
 
@@ -16,6 +16,10 @@ Note that `#` indicates an attribute, class, etc. is protected.
 
 ## Mood Map
 
-![alt text](<UML Pictures/UML Mood Map.drawio.png>)
+![Mood Map](<UML Pictures/UML Mood Map.drawio.png>)
+
+## Profile
+
+![Profile](<UML Pictures/UML Profile.drawio.png>)
 
 ## Search For Users
